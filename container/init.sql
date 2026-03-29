@@ -1,19 +1,19 @@
-CREATE ROLE applicationadmin WITH LOGIN PASSWORD 'b2Led2ke';
+CREATE ROLE applicationpostgres WITH LOGIN PASSWORD 'postgres';
 CREATE DATABASE application;
-GRANT ALL PRIVILEGES ON DATABASE application TO applicationadmin;
+GRANT ALL PRIVILEGES ON DATABASE application TO applicationpostgres;
 
-CREATE ROLE authadmin WITH LOGIN PASSWORD 'b2Led2ke';
+CREATE ROLE authpostgres WITH LOGIN PASSWORD 'postgres';
 CREATE DATABASE auth;
-GRANT ALL PRIVILEGES ON DATABASE auth TO authadmin;
+GRANT ALL PRIVILEGES ON DATABASE auth TO authpostgres;
 
-CREATE ROLE companyadmin WITH LOGIN PASSWORD 'b2Led2ke';
+CREATE ROLE companypostgres WITH LOGIN PASSWORD 'postgres';
 CREATE DATABASE company;
-GRANT ALL PRIVILEGES ON DATABASE company TO companyadmin;
+GRANT ALL PRIVILEGES ON DATABASE company TO companypostgres;
 
-CREATE ROLE rcadmin WITH LOGIN PASSWORD 'b2Led2ke';
+CREATE ROLE rcpostgres WITH LOGIN PASSWORD 'postgres';
 CREATE DATABASE rc;
-GRANT ALL PRIVILEGES ON DATABASE rc TO rcadmin;
+GRANT ALL PRIVILEGES ON DATABASE rc TO rcpostgres;
 
-CREATE ROLE studentadmin WITH LOGIN PASSWORD 'b2Led2ke';
+CREATE ROLE studentpostgres WITH LOGIN PASSWORD 'postgres';
 CREATE DATABASE student;
-GRANT ALL PRIVILEGES ON DATABASE student TO studentadmin;
+GRANT ALL PRIVILEGES ON DATABASE student TO studentpostgres;
